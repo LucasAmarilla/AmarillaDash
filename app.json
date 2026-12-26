@@ -15,19 +15,28 @@
             "topShelfWide2x": "./assets/images/icon-4640x1440.png"
           }
         }
-      ]
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/logo.png",
+          "imageWidth": 240,
+          "resizeMode": "contain",
+          "backgroundColor": "#09090b",
+          "dark": {
+            "image": "./assets/images/logo.png",
+            "backgroundColor": "#09090b"
+          }
+        }
+      ],
+      "expo-router",
+      "expo-status-bar"
     ],
     "android": {
-      "splash": {
-        "image": "./assets/images/icon-1920x720.png"
-      }
-    },
-    "ios": {
-      "splash": {
-        "image": "./assets/images/icon-1920x720.png"
-      }
+      "package": "site.amarilla.AmarillaDash"
     },
     "name": "AmarillaDash",
-    "slug": "AmarillaDash"
+    "slug": "AmarillaDash",
+    "scheme": "amarilladash"
   }
 }
