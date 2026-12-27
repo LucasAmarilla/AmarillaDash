@@ -1,12 +1,21 @@
+export const playerRoutes = {
+    YT: "/routes/players/ytLivePlayer",
+    HLS: "/routes/players/hlsLivePlayer",
+
+} as const;
+
+
 export type Channel = {
     name: string;
     handle: string;
-    type: "YT" | "HLS";
+    type: keyof typeof playerRoutes;
     country?: string;
     thumbnail: string;
 };
 const base =
     "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries";
+
+
 
 export const newsChannels: Channel[] = [
     {
@@ -96,4 +105,21 @@ export const scienceChannels: Channel[] = [
         country: "🇺🇸",
         thumbnail: "https://rebrandlog.com/dl/monterey-bay-aquarium-new-logo-2024.png",
     },
+];
+
+export const myComedyChannels: Channel[] = [
+    {
+        name: "SouthPark Channel",
+        handle: "http://192.168.1.20:9000/live.m3u8",
+        type: "HLS",
+        thumbnail: "https://c.files.bbci.co.uk/11C6/production/_119805540_mgid_arc_content_shared.southpark.jpg",
+        country: "🇺🇸"
+    },
+    {
+        name: "FamilyGuy Channel",
+        handle: "http://192.168.1.20:9001/live.m3u8",
+        type: "HLS",
+        thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiExP5-Ve9I4-yINh_ct_ZrbN0TBHUKGyjWZ1jv7qLoA&s",
+        country: "🇺🇸"
+    }
 ];

@@ -2,7 +2,11 @@ import { View, Text, Pressable, Image, ScrollView } from "react-native";
 import { router } from "expo-router";
 import NewsScroll from "../components/ChannelScroll";
 import ChannelScroll from "../components/ChannelScroll";
-import { newsChannels, scienceChannels } from "../utils/Channels";
+import {
+  myComedyChannels,
+  newsChannels,
+  scienceChannels,
+} from "../utils/Channels";
 
 export default function Home() {
   return (
@@ -30,6 +34,7 @@ export default function Home() {
       >
         <ChannelScroll title="Noticias ao vivo" channels={newsChannels} />
         <ChannelScroll title="Ciencia" channels={scienceChannels} />
+        <ChannelScroll title="My Comedy" channels={myComedyChannels} />
       </ScrollView>
     </View>
   );

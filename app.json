@@ -1,9 +1,18 @@
 {
   "expo": {
+    "name": "AmarillaDash",
+    "slug": "AmarillaDash",
+    "scheme": "amarilladash",
+    "version": "1.0.0",
+    "orientation": "landscape",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#09090b",
+    "icon": "./assets/images/icon-760x760.png",
     "plugins": [
       [
         "@react-native-tvos/config-tv",
         {
+          "isTV": true,
           "androidTVBanner": "./assets/images/icon-400x240.png",
           "appleTVImages": {
             "icon": "./assets/images/icon-1280x768.png",
@@ -19,24 +28,27 @@
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/icon-400x240.png",
-          "imageWidth": 240,
+          "image": "./assets/images/icon-760x760.png",
+          "imageWidth": 180,
           "resizeMode": "contain",
           "backgroundColor": "#09090b",
           "dark": {
-            "image": "./assets/images/icon-400x240.png",
+            "image": "./assets/images/icon-760x760.png",
             "backgroundColor": "#09090b"
           }
         }
       ],
       "expo-router",
-      "expo-status-bar"
+      "expo-status-bar",
+      "expo-video"
     ],
     "android": {
-      "package": "site.amarilla.AmarillaDash"
-    },
-    "name": "AmarillaDash",
-    "slug": "AmarillaDash",
-    "scheme": "amarilladash"
+      "package": "site.amarilla.AmarillaDash",
+      "icon": "./assets/images/icon-760x760.png",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon-760x760.png",
+        "backgroundColor": "#09090b"
+      }
+    }
   }
 }

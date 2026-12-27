@@ -2,8 +2,7 @@ import { router } from "expo-router";
 import { useState } from "react";
 import { Pressable, ScrollView, Text, View } from "react-native";
 import { ImageBackground } from "react-native";
-import { Channel, newsChannels } from "../utils/Channels";
-
+import { playerRoutes, type Channel } from "../utils/Channels";
 type Props = {
   channels: Channel[];
   title: string;
@@ -24,7 +23,7 @@ export default function ChannelScroll({ channels, title }: Props) {
             onBlur={() => setFocused(null)}
             onPress={() =>
               router.push({
-                pathname: "/routes/players/ytLivePlayer",
+                pathname: playerRoutes[channel.type],
                 params: {
                   handle: channel.handle,
                 },
