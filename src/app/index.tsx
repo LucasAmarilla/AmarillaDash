@@ -1,29 +1,36 @@
-import { View, Text, Pressable } from "react-native";
+import { View, Text, Pressable, Image, ScrollView } from "react-native";
 import { router } from "expo-router";
+import NewsScroll from "../components/ChannelScroll";
+import ChannelScroll from "../components/ChannelScroll";
+import { newsChannels, scienceChannels } from "../utils/Channels";
 
 export default function Home() {
   return (
-    <View className="flex-1 items-center justify-center">
-      <Text className="text-4xl text-white">AmarillaDash</Text>
-      <View className="flex flex-row">
+    <View className="flex-1 absolute inset-0 mt-4">
+      <View className="flex-row justify-between items-center px-8">
+        <Image
+          source={require("../../assets/images/logo.png")}
+          className="w-48 h-28"
+          resizeMode="contain"
+        />
+
         <Pressable
           focusable
           className="bg-zinc-800 rounded-xl p-4
-             scale-90 focus:scale-100
-             focus:bg-zinc-600"
-          onPress={() => router.push("routes/main")}
+        scale-90 focus:scale-100 focus:bg-zinc-600"
+          onPress={() => router.push("routes/dashboard")}
         >
-          <Text className="text-white focus:text-red-600">Main</Text>
-        </Pressable>
-        <Pressable
-          focusable
-          className="bg-zinc-800 rounded-xl p-4
-             scale-90 focus:scale-100
-             focus:bg-zinc-600"
-        >
-          <Text className="text-white">Configurações</Text>
+          <Text className="text-white">Dashboard</Text>
         </Pressable>
       </View>
+      <ScrollView
+        className="flex-1"
+        showsVerticalScrollIndicator={false}
+        removeClippedSubviews={false}
+      >
+        <ChannelScroll title="Noticias ao vivo" channels={newsChannels} />
+        <ChannelScroll title="Ciencia" channels={scienceChannels} />
+      </ScrollView>
     </View>
   );
 }

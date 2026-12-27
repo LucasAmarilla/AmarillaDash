@@ -5,7 +5,7 @@ import CurrencyBox from "../../components/CurrencyBox";
 import NewsCarousel from "../../components/NewsCarousel";
 import WeatherBox from "../../components/WeatherBox";
 
-export default function Main() {
+export default function Dashboard() {
   const [cambio, setCambio] = useState<Awaited<
     ReturnType<typeof getCambio>
   > | null>(null);

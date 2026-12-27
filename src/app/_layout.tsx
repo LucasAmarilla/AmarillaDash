@@ -1,11 +1,16 @@
 import "../../global.css";
 import { Slot } from "expo-router";
-import { View } from "react-native";
+import { LinearGradient } from "expo-linear-gradient";
 
 export default function RootLayout() {
   return (
-    <View className="flex-1 bg-zinc-950">
+    <LinearGradient
+      colors={["#3f3f46", "#27272a", "#18181b"]}
+      start={{ x: 0, y: 0 }}
+      end={{ x: 1, y: 1 }}
+      style={{ flex: 1 }}
+    >
       <Slot />
-    </View>
+    </LinearGradient>
   );
 }

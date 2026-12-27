@@ -1,0 +1,99 @@
+export type Channel = {
+    name: string;
+    handle: string;
+    type: "YT" | "HLS";
+    country?: string;
+    thumbnail: string;
+};
+const base =
+    "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries";
+
+export const newsChannels: Channel[] = [
+    {
+        name: "CNN Brasil",
+        handle: "@CNNBrasil",
+        type: "YT",
+        country: "🇧🇷",
+        thumbnail: `${base}/brazil/cnn-brasil-br.png`,
+    },
+    {
+        name: "Band News",
+        handle: "@RadioBandNewsFM",
+        type: "YT",
+        country: "🇧🇷",
+        thumbnail:
+            "https://img.band.com.br/image/2026/06/25/logo-bandnews-fm-10043.png",
+    },
+    {
+        name: "SBT News",
+        handle: "@SBTNews",
+        type: "YT",
+        country: "🇧🇷",
+        thumbnail: `${base}/brazil/sbt-news-br.png`,
+    },
+    {
+        name: "Jovem Pan News",
+        handle: "@jovempannews",
+        type: "YT",
+        country: "🇧🇷",
+        thumbnail: `${base}/brazil/jovem-pan-news-br.png`,
+    },
+    {
+        name: "NBC News",
+        handle: "@NBCNews",
+        type: "YT",
+        country: "🇺🇸",
+        thumbnail: `${base}/united-states/nbc-news-now-us.png`,
+    },
+    {
+        name: "ABC News",
+        handle: "@ABCNews",
+        type: "YT",
+        country: "🇺🇸",
+        thumbnail: `${base}/united-states/abc-news-live-us.png`,
+    },
+    {
+        name: "Sky News",
+        handle: "@SkyNews",
+        type: "YT",
+        country: "🇬🇧",
+        thumbnail: `${base}/united-kingdom/sky-news-uk.png`,
+    },
+];
+
+export const scienceChannels: Channel[] = [
+    {
+        name: "NASA Live",
+        handle: "@NASA",
+        type: "YT",
+        country: "🇺🇸",
+        thumbnail: "https://www.nasa.gov/wp-content/uploads/2023/12/nasainsigniargb150px.png",
+    },
+    {
+        name: "Asahi Astro",
+        handle: "@astroasahi",
+        type: "YT",
+        country: "🇯🇵",
+        thumbnail: "https://subarutelescope.org/en/news/topics/2025/02/03/fig1e-20250103-topics.jpg",
+    },
+    {
+        name: "USGS Volcanoes",
+        handle: "@USGS",
+        type: "YT",
+        country: "🇺🇸",
+        thumbnail: "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/medium/public/media/images/multimediaFile-3776.jpg?itok=HWZwnHyM",
+    },
+    {
+        name: "Explore Nature",
+        handle: "@ExploreLiveNatureCams",
+        type: "YT",
+        thumbnail: "https://explore.org/ExploreShareImage.jpg",
+    },
+    {
+        name: "Monterey Bay Aquarium",
+        handle: "@MontereyBayAquarium",
+        type: "YT",
+        country: "🇺🇸",
+        thumbnail: "https://rebrandlog.com/dl/monterey-bay-aquarium-new-logo-2024.png",
+    },
+];
