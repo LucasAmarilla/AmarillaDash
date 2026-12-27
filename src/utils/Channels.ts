@@ -35,7 +35,7 @@ export const newsChannels: Channel[] = [
     },
     {
         name: "SBT News",
-        handle: "@SBTNews",
+        handle: "channel/UC376n347Ob5Lwzq2WGzF1AA",
         type: "YT",
         country: "🇧🇷",
         thumbnail: `${base}/brazil/sbt-news-br.png`,
@@ -46,6 +46,13 @@ export const newsChannels: Channel[] = [
         type: "YT",
         country: "🇧🇷",
         thumbnail: `${base}/brazil/jovem-pan-news-br.png`,
+    },
+    {
+        name: "Record News",
+        handle: "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8",
+        type: "HLS",
+        country: "🇧🇷",
+        thumbnail: `${base}/brazil/record-news-br.png`,
     },
     {
         name: "NBC News",
@@ -68,6 +75,7 @@ export const newsChannels: Channel[] = [
         country: "🇬🇧",
         thumbnail: `${base}/united-kingdom/sky-news-uk.png`,
     },
+
 ];
 
 export const scienceChannels: Channel[] = [
