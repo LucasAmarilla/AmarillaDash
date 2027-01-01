@@ -40,7 +40,16 @@
       ],
       "expo-router",
       "expo-status-bar",
-      "expo-video"
+      "expo-video",
+      "react-native-vlc-media-player",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 26
+          }
+        }
+      ]
     ],
     "android": {
       "package": "site.amarilla.AmarillaDash",
@@ -48,7 +57,11 @@
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/icon-760x760.png",
         "backgroundColor": "#09090b"
-      }
+      },
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.CHANGE_WIFI_MULTICAST_STATE"
+      ]
     }
   }
 }

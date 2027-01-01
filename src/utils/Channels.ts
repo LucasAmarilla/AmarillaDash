@@ -1,6 +1,9 @@
 export const playerRoutes = {
     YT: "/routes/players/ytLivePlayer",
     HLS: "/routes/players/hlsLivePlayer",
+    RTSB: "/routes/players/rtsbLivePlayer",
+
+
 
 } as const;
 
@@ -118,29 +121,29 @@ export const scienceChannels: Channel[] = [
 export const myComedyChannels: Channel[] = [
     {
         name: "SouthPark Channel",
-        handle: "http://192.168.1.20:9000/live.m3u8",
-        type: "HLS",
+        handle: "9000",
+        type: "RTSB",
         thumbnail: "https://c.files.bbci.co.uk/11C6/production/_119805540_mgid_arc_content_shared.southpark.jpg",
         country: "🇺🇸"
     },
     {
         name: "FamilyGuy Channel",
-        handle: "http://192.168.1.20:9001/live.m3u8",
-        type: "HLS",
+        handle: "9001",
+        type: "RTSB",
         thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiExP5-Ve9I4-yINh_ct_ZrbN0TBHUKGyjWZ1jv7qLoA&s",
-        country: "🇺🇸"
+        country: ""
     },
     {
         name: "TBBT",
-        handle: "http://192.168.1.20:9002/live.m3u8",
-        type: "HLS",
+        handle: "9002",
+        type: "RTSB",
         thumbnail: "https://streamlogos.com/images/tv-shows/the-big-bang-theory/the-big-bang-theory-logo-transparent-800w.png",
         country: "🇺🇸"
     },
     {
         name: "ModernFamily",
-        handle: "http://192.168.1.20:9003/live.m3u8",
-        type: "HLS",
+        handle: "9003",
+        type: "RTSB",
         thumbnail: "https://streamlogos.com/images/tv-shows/modern-family/modern-family-logo-transparent-800w.png",
         country: "🇺🇸"
     }
